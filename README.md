@@ -46,10 +46,11 @@ npm start
 npm run android
 ```
 
-**For iOS:**
+**For iOS (Simulator or Physical Device):**
 ```sh
 npm run ios
 ```
+*(Note: If running on a physical iOS device for the first time, you may need to go to **Settings > General > VPN & Device Management** on your iPhone to trust your Apple Developer certificate).*
 
 ## Testing
 
